@@ -4,5 +4,7 @@ __pycache__/
 data/
 checkpoints/*.pth
 results/*.csv
+results/*.pth
 results/*.png
 results/*.json
+results/figures/*
