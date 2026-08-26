@@ -1,6 +1,6 @@
 # Resource-Adaptive Dynamic CNN
 
-A refactored PyTorch project for **resource-adaptive Edge AI** based on a CNN with **confidence-based early exits** and **INT8 weight quantization**.
+A  PyTorch project for **resource-adaptive Edge AI** based on a CNN with **confidence-based early exits** and **INT8 weight quantization**.
 
 The objective is to study the trade-off between:
 
