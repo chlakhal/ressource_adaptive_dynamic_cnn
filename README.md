@@ -98,8 +98,7 @@ ressource_adaptive_dynamic_cnn/
 | `benchmark.py`    | Latency and throughput measurement       |
 | `sweep.py`        | Threshold + quantization experiments     |
 | `plot_results.py` | Result visualization                     |
-| `utils.py`        | Checkpoints and common utilities         |
-| `run_all.py`      | Complete evaluation pipeline             |
+| `utils.py`        | Checkpoints and common utilities         |           |
 
 The refactoring keeps computation, evaluation, benchmarking and quantization centralized instead of duplicating them in individual experiments.
 
